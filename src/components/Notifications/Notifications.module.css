@@ -1,0 +1,120 @@
+.container {
+  position: fixed;
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: min(420px, calc(100vw - 32px));
+  width: 100%;
+  pointer-events: none;
+}
+
+.pos_top-right {
+  top: 18px;
+  right: 18px;
+}
+
+.pos_bottom-right {
+  bottom: 18px;
+  right: 18px;
+}
+
+.pos_bottom-center {
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Toast — floating surface with full border and offset shadow */
+.toast {
+  pointer-events: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--cui-radius-md);
+  border: 1px solid var(--cui-border-default);
+  background-color: var(--cui-bg-elevated);
+  color: var(--cui-text-primary);
+  box-shadow: var(--cui-shadow-popover);
+  font-size: var(--cui-text-sm);
+  line-height: 1.45;
+}
+
+.icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.message {
+  color: inherit;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.variant_info {
+  background-color: var(--cui-info-bg);
+  border-color: var(--cui-info-border);
+  color: var(--cui-info-fg);
+}
+
+.variant_success {
+  background-color: var(--cui-success-bg);
+  border-color: var(--cui-success-border);
+  color: var(--cui-success-fg);
+}
+
+.variant_warning {
+  background-color: var(--cui-warning-bg);
+  border-color: var(--cui-warning-border);
+  color: var(--cui-warning-fg);
+}
+
+.variant_danger {
+  background-color: var(--cui-danger-bg);
+  border-color: var(--cui-danger-border);
+  color: var(--cui-danger-fg);
+}
+
+/* Snackbar — compact inverted bar for quick undo/confirmation */
+.snackbar {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 14px;
+  border-radius: var(--cui-radius-md);
+  background-color: var(--cui-rail-bg);
+  color: var(--cui-rail-text);
+  border: 1px solid var(--cui-rail-border);
+  box-shadow: var(--cui-shadow-popover);
+  font-size: var(--cui-text-sm);
+  font-weight: 600;
+}
+
+.snackbarMessage {
+  flex: 1;
+}
+
+.snackbarActions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
