@@ -1,0 +1,257 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: var(--cui-text-sm);
+  font-weight: 700;
+  color: var(--cui-text-primary);
+}
+
+.selectWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nativeSelect {
+  width: 100%;
+  height: 38px;
+  padding: 0 34px 0 12px;
+  appearance: none;
+  border-radius: var(--cui-radius-sm);
+  border: 1px solid var(--cui-border-default);
+  background-color: var(--cui-bg-surface);
+  color: var(--cui-text-primary);
+  font-family: var(--cui-font-sans);
+  font-size: var(--cui-text-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nativeSelect:hover:not(:disabled) {
+  border-color: var(--cui-border-strong);
+}
+
+.nativeSelect:focus {
+  border-color: var(--cui-focus-ring);
+}
+
+.chevron {
+  position: absolute;
+  right: 11px;
+  pointer-events: none;
+  color: var(--cui-text-muted);
+}
+
+.inputError {
+  border-color: var(--cui-danger-fg);
+}
+
+.hintText {
+  font-size: var(--cui-text-xs);
+  color: var(--cui-text-muted);
+}
+
+.errorText {
+  font-size: var(--cui-text-xs);
+  font-weight: 700;
+  color: var(--cui-danger-fg);
+}
+
+/* Combobox */
+.combobox {
+  position: relative;
+}
+
+.triggerRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.trigger {
+  flex: 1;
+  min-width: 0;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--cui-radius-sm);
+  border: 1px solid var(--cui-border-default);
+  background-color: var(--cui-bg-surface);
+  color: var(--cui-text-primary);
+  font-family: var(--cui-font-sans);
+  font-size: var(--cui-text-sm);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.trigger:hover:not(:disabled) {
+  border-color: var(--cui-border-strong);
+}
+
+.triggerOpen {
+  border-color: var(--cui-focus-ring);
+}
+
+.triggerValue {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.triggerPlaceholder {
+  color: var(--cui-text-muted);
+  font-weight: 600;
+}
+
+.triggerMeta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  color: var(--cui-text-muted);
+}
+
+.clearBtn {
+  width: 34px;
+  height: 38px;
+  border-radius: var(--cui-radius-sm);
+  border: 1px solid var(--cui-border-default);
+  background-color: var(--cui-bg-subtle);
+  color: var(--cui-text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.clearBtn:hover {
+  color: var(--cui-text-primary);
+  border-color: var(--cui-border-strong);
+}
+
+.menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 60;
+  border-radius: var(--cui-radius-md);
+  border: 1px solid var(--cui-border-strong);
+  background-color: var(--cui-bg-elevated);
+  box-shadow: var(--cui-shadow-popover);
+  overflow: hidden;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--cui-border-subtle);
+  background-color: var(--cui-bg-subtle);
+}
+
+.searchIcon {
+  color: var(--cui-text-muted);
+  flex-shrink: 0;
+}
+
+.searchInput {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--cui-text-primary);
+  font-family: var(--cui-font-sans);
+  font-size: var(--cui-text-sm);
+  outline: none;
+}
+
+.optionList {
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  max-height: 260px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.optionBtn {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: var(--cui-radius-sm);
+  background: transparent;
+  color: var(--cui-text-primary);
+  font-family: var(--cui-font-sans);
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.optionBtn:hover:not(:disabled) {
+  background-color: var(--cui-bg-subtle);
+}
+
+.optionSelected {
+  background-color: var(--cui-bg-subtle);
+  border-color: var(--cui-accent-highlight);
+}
+
+.optionMain {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.optionLabel {
+  font-size: var(--cui-text-sm);
+  font-weight: 700;
+}
+
+.optionSnippet {
+  font-size: var(--cui-text-xs);
+  color: var(--cui-text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.optionRight {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  color: var(--cui-accent-highlight);
+}
+
+.optionBadge {
+  font-family: var(--cui-font-mono);
+  font-size: 0.6875rem;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 7px;
+  border-radius: var(--cui-radius-pill);
+  background-color: var(--cui-bg-subtle);
+  border: 1px solid var(--cui-border-default);
+  color: var(--cui-accent-secondary);
+}
+
+.emptyOption {
+  padding: 14px 10px;
+  text-align: center;
+  font-size: var(--cui-text-xs);
+  color: var(--cui-text-muted);
+}
