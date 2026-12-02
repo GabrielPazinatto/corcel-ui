@@ -1,0 +1,118 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--cui-text-primary);
+  user-select: none;
+}
+
+.inverse {
+  color: var(--cui-rail-text);
+}
+
+.monogram {
+  flex-shrink: 0;
+  display: block;
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.wordmark {
+  font-family: var(--cui-font-display);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: lowercase;
+}
+
+.descriptor {
+  font-family: var(--cui-font-sans);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cui-accent-secondary);
+  margin-top: 3px;
+}
+
+.inverse .descriptor {
+  color: #8ac2be;
+}
+
+.size_sm .wordmark {
+  font-size: 0.875rem;
+}
+.size_sm .descriptor {
+  font-size: 0.5625rem;
+}
+
+.size_md .wordmark {
+  font-size: 1.125rem;
+}
+.size_md .descriptor {
+  font-size: 0.625rem;
+}
+
+.size_lg .wordmark {
+  font-size: 1.5rem;
+}
+.size_lg .descriptor {
+  font-size: 0.75rem;
+}
+
+/* Signature 3-layer rule: Língua / Contexto / Corpus */
+.layerBar {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.barFull {
+  display: flex;
+  width: 100%;
+  gap: 0;
+}
+
+.bar_sm span {
+  height: 3px;
+}
+
+.bar_md span {
+  height: 4px;
+}
+
+.layerBar:not(.barFull) span {
+  border-radius: var(--cui-radius-pill);
+}
+
+.layerLingua {
+  background-color: var(--cui-brand-lingua);
+  width: 40px;
+}
+
+.layerContexto {
+  background-color: var(--cui-brand-contexto);
+  width: 28px;
+}
+
+.layerCorpus {
+  background-color: var(--cui-brand-corpus);
+  width: 18px;
+}
+
+.barFull .layerLingua {
+  flex: 42;
+  width: auto;
+}
+
+.barFull .layerContexto {
+  flex: 34;
+  width: auto;
+}
+
+.barFull .layerCorpus {
+  flex: 24;
+  width: auto;
+}
