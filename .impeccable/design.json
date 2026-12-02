@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "world": "trama-corcel",
+  "seedReference": "seed:521635b27f99fe44",
+  "tokenFiles": [
+    "src/styles/tokens.css",
+    "src/styles/base.css"
+  ],
+  "themes": ["light", "dark"],
+  "colors": {
+    "lingua": "#152c4b",
+    "contexto": "#3c7774",
+    "corpus": "#b85a38",
+    "areia": "#f4f0e8",
+    "darkCanvas": "#0e1d33"
+  },
+  "fonts": {
+    "display": "Syncopate",
+    "sans": "Nunito",
+    "mono": "JetBrains Mono"
+  }
+}

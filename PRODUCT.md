@@ -36,6 +36,7 @@ Purpose-built for the CorCel ecosystem — bridging dense linguistic corpus-anno
 - **Themes:** Both Light (Areia) and Dark (Azul profundo) themes required in v1.
 - **Compatibility:** Must support both React 18 and React 19 consumers via `peerDependencies`; CSS exported via tokens + CSS Modules (no Tailwind requirement).
 - **Language / i18n:** Components must be locale-agnostic (all visible copy passed via props or configurable defaults); Storybook documentation and examples in PT-BR, keeping in mind that Celpe-Bras students may use the platform with EN/ES support.
+- **Terminology:** Always use **"texto"** (never **"redação"**) in UI copy, labels, prototypes, and Storybook documentation.
 - **Distribution:** Public npm package `corcel-ui` (name verified available on npm).
 - **Open decision:** Final product name for the Celpe-Bras evaluation platform (`corcel-page`) is still TBD.
 
