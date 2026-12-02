@@ -119,6 +119,16 @@ dist
 # DynamoDB Local files
 .dynamodb/
 
+# Impeccable local & runtime files
+.impeccable/config.local.json
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/critique/snapshots/
+
+# Storybook build output
+storybook-static/
+
 # Firebase cache directory
 .firebase/
 
