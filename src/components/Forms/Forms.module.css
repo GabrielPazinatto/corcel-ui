@@ -1,0 +1,165 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.label {
+  font-size: var(--cui-text-sm);
+  font-weight: 700;
+  color: var(--cui-text-primary);
+}
+
+.counter {
+  font-family: var(--cui-font-mono);
+  font-size: var(--cui-text-xs);
+  font-variant-numeric: tabular-nums;
+  color: var(--cui-text-muted);
+}
+
+.input,
+.textarea {
+  width: 100%;
+  background-color: var(--cui-bg-surface);
+  color: var(--cui-text-primary);
+  border: 1px solid var(--cui-border-default);
+  border-radius: var(--cui-radius-sm);
+  font-family: var(--cui-font-sans);
+  font-size: var(--cui-text-sm);
+  transition: border-color var(--cui-duration-fast) var(--cui-ease-out);
+}
+
+.input {
+  height: 38px;
+  padding: 0 12px;
+}
+
+.textarea {
+  min-height: 140px;
+  padding: 12px 14px;
+  line-height: 1.7;
+  resize: vertical;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--cui-text-muted);
+  opacity: 0.85;
+}
+
+.input:hover:not(:disabled),
+.textarea:hover:not(:disabled) {
+  border-color: var(--cui-border-strong);
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--cui-focus-ring);
+}
+
+.inputError {
+  border-color: var(--cui-danger-fg);
+}
+
+.hintText {
+  font-size: var(--cui-text-xs);
+  color: var(--cui-text-muted);
+}
+
+.errorText {
+  font-size: var(--cui-text-xs);
+  font-weight: 700;
+  color: var(--cui-danger-fg);
+}
+
+/* Checkbox */
+.checkboxWrap {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  accent-color: var(--cui-accent-secondary);
+  cursor: pointer;
+}
+
+.checkboxCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.checkboxLabel {
+  font-size: var(--cui-text-sm);
+  font-weight: 600;
+  color: var(--cui-text-primary);
+}
+
+/* DropZone */
+.dropZone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 20px 16px;
+  border-radius: var(--cui-radius-md);
+  border: 1.5px dashed var(--cui-accent-secondary);
+  background-color: var(--cui-success-bg);
+  color: var(--cui-success-fg);
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background-color var(--cui-duration-fast) var(--cui-ease-out),
+    border-color var(--cui-duration-fast) var(--cui-ease-out);
+}
+
+.dropZone:hover:not(.dropZoneDisabled),
+.dropZoneDragging {
+  border-color: var(--cui-accent-highlight);
+  background-color: var(--cui-token-candidate-bg);
+  color: var(--cui-token-candidate-fg);
+}
+
+.dropZoneDisabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dropIcon {
+  flex-shrink: 0;
+}
+
+.dropTitle {
+  font-size: var(--cui-text-sm);
+  font-weight: 700;
+}
+
+.dropDesc {
+  font-size: var(--cui-text-xs);
+  opacity: 0.85;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
