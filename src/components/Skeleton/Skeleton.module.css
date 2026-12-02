@@ -1,0 +1,40 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.skeleton {
+  display: block;
+  background-color: var(--cui-bg-subtle);
+  animation: cui-skeleton-pulse 1.6s ease-in-out infinite;
+}
+
+.var_text {
+  height: 14px;
+  width: 100%;
+  border-radius: var(--cui-radius-xs);
+}
+
+.var_rect {
+  height: 96px;
+  width: 100%;
+  border-radius: var(--cui-radius-md);
+}
+
+.var_circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+@keyframes cui-skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
