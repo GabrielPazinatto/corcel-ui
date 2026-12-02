@@ -1,0 +1,84 @@
+.spinner {
+  display: inline-block;
+  border-radius: 50%;
+  border: 2.5px solid var(--cui-border-default);
+  border-top-color: var(--cui-accent-highlight);
+  animation: cui-list-spin 0.7s linear infinite;
+}
+
+.spin_sm {
+  width: 16px;
+  height: 16px;
+  border-width: 2px;
+}
+
+.spin_md {
+  width: 24px;
+  height: 24px;
+}
+
+.spin_lg {
+  width: 34px;
+  height: 34px;
+  border-width: 3px;
+}
+
+@keyframes cui-list-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.listState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  padding: 36px 24px;
+  border-radius: var(--cui-radius-lg);
+  border: 1px dashed var(--cui-border-strong);
+  background-color: var(--cui-bg-surface);
+  color: var(--cui-text-primary);
+}
+
+.variant_error {
+  border-style: solid;
+  border-color: var(--cui-danger-border);
+  background-color: var(--cui-danger-bg);
+  color: var(--cui-danger-fg);
+}
+
+.iconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cui-accent-secondary);
+}
+
+.variant_error .iconWrap {
+  color: var(--cui-danger-fg);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--cui-text-base);
+  font-weight: 800;
+}
+
+.description {
+  margin: 0;
+  max-width: 46ch;
+  font-size: var(--cui-text-sm);
+  color: var(--cui-text-muted);
+}
+
+.variant_error .description {
+  color: inherit;
+  opacity: 0.9;
+}
+
+.action {
+  margin-top: 6px;
+}
