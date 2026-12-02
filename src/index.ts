@@ -117,4 +117,22 @@ export type {
   UseThemeOptions,
 } from "./components/Theme/ThemeToggle";
 
+export { SegmentedControl } from "./components/SegmentedControl/SegmentedControl";
+export type {
+  SegmentedControlProps,
+  SegmentedOption,
+} from "./components/SegmentedControl/SegmentedControl";
+
+export { StatusPill } from "./components/StatusPill/StatusPill";
+export type { StatusPillProps, StatusPillTone } from "./components/StatusPill/StatusPill";
+
+export { Collapsible, MenuActionItem } from "./components/Collapsible/Collapsible";
+export type {
+  CollapsibleProps,
+  MenuActionItemProps,
+} from "./components/Collapsible/Collapsible";
+
+export { Drawer } from "./components/Drawer/Drawer";
+export type { DrawerProps } from "./components/Drawer/Drawer";
+
 export { cn } from "./utils/cn";
