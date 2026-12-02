@@ -39,7 +39,7 @@
 ## Component Inventory (v0.1.0)
 
 - **Brand:** `CorcelLogo`, `LayerBar`
-- **Shell & Layout:** `SystemLayout` (collapsible Azul profundo sidebar with sections + `IconButton` rail toggle + `TopBar` + optional footer), `AuthLayout`, `Drawer`, `Stack`, `Card`, `CardTitle`, `SectionHeader`, `MetricCard`, `FilterGrid`
-- **Actions & Indicators:** `Button`, `IconButton`, `ThemeToggle` (`useTheme`), `SegmentedControl`, `Badge`, `StatusPill`, `Kbd`, `ShortcutBar`, `Banner`, `ProgressInline`, `Toast`, `ToastContainer`, `Snackbar`, `ListState`, `Spinner`
+- **Shell & Layout:** `SystemLayout` (collapsible Azul profundo sidebar with sections + `IconButton` rail toggle + `TopBar` + optional footer), `AuthLayout`, `Drawer`, `Container`, `Grid`, `GridItem`, `SplitPane`, `Divider`, `Stack`, `Card`, `CardTitle`, `SectionHeader`, `MetricCard`, `FilterGrid`
+- **Actions & Indicators:** `Button`, `IconButton`, `ThemeToggle` (`useTheme`), `SegmentedControl`, `Tabs`, `Breadcrumb`, `Tooltip`, `DropdownMenu`, `Badge`, `StatusPill`, `Kbd`, `ShortcutBar`, `Banner`, `ProgressInline`, `Toast`, `ToastContainer`, `Snackbar`, `ListState`, `Spinner`, `Skeleton`
 - **Forms & Data:** `FormField`, `TextArea`, `Checkbox`, `DropZone`, `Select`, `Combobox`, `Collapsible`, `MenuActionItem`, `Dialog`, `GenericTable`
 - **Annotated Text & Productivity:** `ReadingSurface`, `TextToken`, `TokenActionPopover`
