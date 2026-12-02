@@ -1,0 +1,114 @@
+/* Banner — full border + tinted surface + leading icon (never one-sided bar) */
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: var(--cui-radius-md);
+  border: 1px solid transparent;
+  font-size: var(--cui-text-sm);
+  line-height: 1.5;
+}
+
+.bannerIcon {
+  display: inline-flex;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.bannerBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.bannerTitle {
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.bannerContent {
+  color: inherit;
+}
+
+.bannerActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.banner_info {
+  background-color: var(--cui-info-bg);
+  border-color: var(--cui-info-border);
+  color: var(--cui-info-fg);
+}
+
+.banner_success {
+  background-color: var(--cui-success-bg);
+  border-color: var(--cui-success-border);
+  color: var(--cui-success-fg);
+}
+
+.banner_warning {
+  background-color: var(--cui-warning-bg);
+  border-color: var(--cui-warning-border);
+  color: var(--cui-warning-fg);
+}
+
+.banner_danger {
+  background-color: var(--cui-danger-bg);
+  border-color: var(--cui-danger-border);
+  color: var(--cui-danger-fg);
+}
+
+/* ProgressInline */
+.progressWrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 140px;
+}
+
+.progressLabel {
+  font-size: var(--cui-text-xs);
+  font-weight: 700;
+  color: var(--cui-text-muted);
+  white-space: nowrap;
+}
+
+.progressTrack {
+  flex: 1;
+  height: 7px;
+  min-width: 72px;
+  background-color: var(--cui-bg-subtle);
+  border: 1px solid var(--cui-border-subtle);
+  border-radius: var(--cui-radius-pill);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: var(--cui-radius-pill);
+  transition: width var(--cui-duration-base) var(--cui-ease-out);
+}
+
+.fill_contexto {
+  background-color: var(--cui-accent-secondary);
+}
+
+.fill_corpus {
+  background-color: var(--cui-accent-highlight);
+}
+
+.fill_lingua {
+  background-color: var(--cui-accent-primary);
+}
+
+.progressValue {
+  font-family: var(--cui-font-mono);
+  font-size: var(--cui-text-xs);
+  font-variant-numeric: tabular-nums;
+  color: var(--cui-text-secondary);
+  min-width: 34px;
+  text-align: right;
+}
