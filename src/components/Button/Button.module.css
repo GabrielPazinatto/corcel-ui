@@ -1,0 +1,116 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--cui-font-sans);
+  font-weight: 700;
+  border-radius: var(--cui-radius-sm);
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    background-color var(--cui-duration-fast) var(--cui-ease-out),
+    border-color var(--cui-duration-fast) var(--cui-ease-out),
+    color var(--cui-duration-fast) var(--cui-ease-out);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* Sizes */
+.size_sm {
+  height: 30px;
+  padding: 0 11px;
+  font-size: var(--cui-text-xs);
+}
+
+.size_md {
+  height: 36px;
+  padding: 0 15px;
+  font-size: var(--cui-text-sm);
+}
+
+.size_lg {
+  height: 44px;
+  padding: 0 20px;
+  font-size: var(--cui-text-base);
+}
+
+/* Variants */
+.variant_primary {
+  background-color: var(--cui-accent-primary);
+  color: var(--cui-accent-primary-fg);
+  border-color: var(--cui-accent-primary);
+}
+.variant_primary:hover:not(:disabled) {
+  background-color: var(--cui-accent-primary-hover);
+  border-color: var(--cui-accent-primary-hover);
+}
+
+.variant_secondary {
+  background-color: var(--cui-bg-subtle);
+  color: var(--cui-text-primary);
+  border-color: var(--cui-border-default);
+}
+.variant_secondary:hover:not(:disabled) {
+  background-color: var(--cui-bg-hover);
+  border-color: var(--cui-border-strong);
+}
+
+.variant_highlight {
+  background-color: var(--cui-accent-highlight);
+  color: var(--cui-accent-highlight-fg);
+  border-color: var(--cui-accent-highlight);
+}
+.variant_highlight:hover:not(:disabled) {
+  background-color: var(--cui-accent-highlight-hover);
+  border-color: var(--cui-accent-highlight-hover);
+}
+
+.variant_ghost {
+  background-color: transparent;
+  color: var(--cui-text-primary);
+  border-color: transparent;
+}
+.variant_ghost:hover:not(:disabled) {
+  background-color: var(--cui-bg-subtle);
+}
+
+.variant_danger {
+  background-color: var(--cui-danger-bg);
+  color: var(--cui-danger-fg);
+  border-color: var(--cui-danger-border);
+}
+.variant_danger:hover:not(:disabled) {
+  background-color: var(--cui-danger-fg);
+  color: var(--cui-text-inverse);
+  border-color: var(--cui-danger-fg);
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  animation: cui-spin 0.65s linear infinite;
+}
+
+@keyframes cui-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
