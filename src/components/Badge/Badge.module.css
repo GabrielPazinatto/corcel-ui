@@ -1,0 +1,138 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: var(--cui-radius-pill);
+  border: 1px solid var(--cui-border-default);
+  font-family: var(--cui-font-mono);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+.size_sm {
+  font-size: 0.6875rem;
+  padding: 2px 7px;
+}
+
+.size_md {
+  font-size: 0.75rem;
+  padding: 3px 10px;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.variant_neutral {
+  background-color: var(--cui-bg-subtle);
+  color: var(--cui-text-secondary);
+}
+
+.variant_lingua {
+  background-color: var(--cui-brand-lingua-subtle);
+  color: var(--cui-brand-lingua);
+  border-color: rgba(21, 44, 75, 0.2);
+}
+
+[data-theme="dark"] .variant_lingua,
+:root.dark .variant_lingua {
+  background-color: rgba(244, 240, 232, 0.12);
+  color: var(--cui-text-primary);
+  border-color: rgba(244, 240, 232, 0.24);
+}
+
+.variant_contexto {
+  background-color: var(--cui-success-bg);
+  color: var(--cui-success-fg);
+  border-color: var(--cui-success-border);
+}
+
+.variant_corpus {
+  background-color: var(--cui-token-candidate-bg);
+  color: var(--cui-token-candidate-fg);
+  border-color: var(--cui-accent-highlight);
+}
+
+.variant_info {
+  background-color: var(--cui-info-bg);
+  color: var(--cui-info-fg);
+  border-color: var(--cui-info-border);
+}
+
+.variant_success {
+  background-color: var(--cui-success-bg);
+  color: var(--cui-success-fg);
+  border-color: var(--cui-success-border);
+}
+
+.variant_warning {
+  background-color: var(--cui-warning-bg);
+  color: var(--cui-warning-fg);
+  border-color: var(--cui-warning-border);
+}
+
+.variant_danger {
+  background-color: var(--cui-danger-bg);
+  color: var(--cui-danger-fg);
+  border-color: var(--cui-danger-border);
+}
+
+/* Kbd */
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: var(--cui-radius-xs);
+  border: 1px solid var(--cui-border-strong);
+  background-color: var(--cui-bg-canvas);
+  color: var(--cui-text-primary);
+  font-family: var(--cui-font-mono);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* ShortcutBar */
+.shortcutBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 8px 18px;
+  background-color: var(--cui-bg-surface);
+  border-top: 1px solid var(--cui-border-default);
+  font-size: var(--cui-text-xs);
+  color: var(--cui-text-muted);
+}
+
+.shortcutList {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.shortcutItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.keyGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.shortcutStatus {
+  font-family: var(--cui-font-mono);
+  font-size: 0.75rem;
+  color: var(--cui-accent-secondary);
+}
