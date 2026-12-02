@@ -1,0 +1,85 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  background-color: var(--cui-bg-canvas);
+  color: var(--cui-text-primary);
+}
+
+.topRight {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.brandHeader {
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  background-color: var(--cui-bg-surface);
+  border: 1px solid var(--cui-border-default);
+  border-radius: var(--cui-radius-lg);
+  overflow: hidden;
+  padding: 28px 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.layerBar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.cardHead {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--cui-text-2xl);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--cui-text-primary);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: var(--cui-text-sm);
+  color: var(--cui-text-muted);
+  line-height: 1.5;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer {
+  font-size: var(--cui-text-xs);
+  color: var(--cui-text-muted);
+  text-align: center;
+}
