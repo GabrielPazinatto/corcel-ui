@@ -1,0 +1,131 @@
+.collapsible {
+  border-radius: var(--cui-radius-md);
+  border: 1px solid var(--cui-border-default);
+  background-color: var(--cui-bg-surface);
+  overflow: hidden;
+}
+
+.trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border: none;
+  background: transparent;
+  color: var(--cui-text-primary);
+  font-family: var(--cui-font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--cui-duration-fast) var(--cui-ease-out);
+}
+
+.trigger:hover {
+  background-color: var(--cui-bg-subtle);
+}
+
+.triggerText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--cui-text-sm);
+  font-weight: 800;
+}
+
+.subtitle {
+  font-size: var(--cui-text-xs);
+  color: var(--cui-text-muted);
+}
+
+.triggerRight {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  color: var(--cui-text-muted);
+}
+
+.chevron {
+  transition: transform var(--cui-duration-fast) var(--cui-ease-out);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.content {
+  padding: 14px 16px;
+  border-top: 1px solid var(--cui-border-subtle);
+  font-size: var(--cui-text-sm);
+  color: var(--cui-text-primary);
+}
+
+/* MenuActionItem */
+.menuItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--cui-radius-sm);
+  background: transparent;
+  color: var(--cui-text-primary);
+  font-family: var(--cui-font-sans);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color var(--cui-duration-fast) var(--cui-ease-out),
+    color var(--cui-duration-fast) var(--cui-ease-out);
+}
+
+.menuItem:hover:not(:disabled) {
+  background-color: var(--cui-bg-subtle);
+}
+
+.menuItem:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.menuItemDanger {
+  color: var(--cui-danger-fg);
+}
+
+.menuItemDanger:hover:not(:disabled) {
+  background-color: var(--cui-danger-bg);
+}
+
+.menuIcon {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  color: var(--cui-text-muted);
+}
+
+.menuItemDanger .menuIcon {
+  color: var(--cui-danger-fg);
+}
+
+.menuText {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.menuLabel {
+  font-size: var(--cui-text-sm);
+  font-weight: 700;
+}
+
+.menuDesc {
+  font-size: var(--cui-text-xs);
+  color: var(--cui-text-muted);
+}
