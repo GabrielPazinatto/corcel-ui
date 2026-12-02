@@ -1,0 +1,99 @@
+.container {
+  width: 100%;
+}
+
+.centered {
+  margin-inline: auto;
+}
+
+.size_sm {
+  max-width: 640px;
+}
+
+.size_md {
+  max-width: 860px;
+}
+
+.size_lg {
+  max-width: 1120px;
+}
+
+.size_xl {
+  max-width: 1360px;
+}
+
+.size_full {
+  max-width: 100%;
+}
+
+.grid {
+  display: grid;
+  width: 100%;
+}
+
+.gridItem {
+  min-width: 0;
+}
+
+/* SplitPane */
+.splitPane {
+  display: grid;
+  width: 100%;
+  align-items: start;
+}
+
+.pane {
+  min-width: 0;
+}
+
+.ratio_50-50 {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.ratio_60-40 {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+}
+
+.ratio_65-35 {
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+}
+
+.ratio_70-30 {
+  grid-template-columns: minmax(0, 2.33fr) minmax(0, 1fr);
+}
+
+@media (max-width: 900px) {
+  .splitPane {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Divider */
+.dividerHorizontal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.dividerLine {
+  flex: 1;
+  height: 1px;
+  background-color: var(--cui-border-default);
+}
+
+.dividerLabel {
+  font-size: var(--cui-text-xs);
+  font-weight: 700;
+  color: var(--cui-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.dividerVertical {
+  width: 1px;
+  align-self: stretch;
+  min-height: 20px;
+  background-color: var(--cui-border-default);
+}
